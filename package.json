@@ -1,0 +1,8 @@
+{
+  "name": "site-dra-leticia",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Site institucional da Dra. Letícia Fernandes (Instituto Letícia Fernandes), por Connect Pro",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
